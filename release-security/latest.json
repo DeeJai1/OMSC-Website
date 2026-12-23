@@ -1,14 +1,14 @@
 {
   "status": "available",
-  "version": "1.0.1",
-  "releaseUrl": "https://github.com/DeeJai1/OldMan-Stream-Companion-Public/releases/tag/v1.0.1",
-  "publishedAt": "2026-12-01T09:26:22Z",
-  "completedAt": "2026-12-01T09:06:52.2797430Z",
+  "version": "1.0.2",
+  "releaseUrl": "https://github.com/DeeJai1/OldMan-Stream-Companion-Public/releases/tag/v1.0.2",
+  "publishedAt": "2026-12-23T21:58:22Z",
+  "completedAt": "2026-12-23T21:35:59.1134904Z",
   "scanner": {
     "name": "Microsoft Defender Antivirus",
-    "engineVersion": "1.1.26100.4",
-    "signatureVersion": "1.463.553.0",
-    "signatureUpdatedAt": "2026-12-01T02:32:51.0000000Z",
+    "engineVersion": "1.1.26110.10",
+    "signatureVersion": "1.467.143.0",
+    "signatureUpdatedAt": "2026-12-23T15:16:40.0000000Z",
     "scanType": "custom",
     "automaticSampleSubmission": "never-send",
     "remediationEnabled": false,
@@ -18,22 +18,22 @@
   "result": "no-threats-detected",
   "packages": [
     {
-      "name": "OldManStreamCompanion-Setup-1.0.1.exe",
-      "size": 122782672,
-      "sha256": "53764632e51753376604fe78b073a29482e3b99ecb2ecfc0d62f8a32bace8a3b",
+      "name": "OldManStreamCompanion-Setup-1.0.2.exe",
+      "size": 126210711,
+      "sha256": "6c4056b38a72993e3a8da6db95591661b773dfe573b22dec5823171ff73c33da",
       "authenticodeStatus": "NotSigned",
-      "url": "https://github.com/DeeJai1/OldMan-Stream-Companion-Public/releases/download/v1.0.1/OldManStreamCompanion-Setup-1.0.1.exe",
-      "checksumUrl": "https://github.com/DeeJai1/OldMan-Stream-Companion-Public/releases/download/v1.0.1/OldManStreamCompanion-Setup-1.0.1.exe.sha256"
+      "url": "https://github.com/DeeJai1/OldMan-Stream-Companion-Public/releases/download/v1.0.2/OldManStreamCompanion-Setup-1.0.2.exe",
+      "checksumUrl": "https://github.com/DeeJai1/OldMan-Stream-Companion-Public/releases/download/v1.0.2/OldManStreamCompanion-Setup-1.0.2.exe.sha256"
     },
     {
-      "name": "OldManStreamCompanion-win-x64-v1.0.1.zip",
-      "size": 156779586,
-      "sha256": "5fc22acd5aa18fddbfd745205f152ea85f5c28bd7cc13ece7684f5dfd2de577f",
-      "url": "https://github.com/DeeJai1/OldMan-Stream-Companion-Public/releases/download/v1.0.1/OldManStreamCompanion-win-x64-v1.0.1.zip",
-      "checksumUrl": "https://github.com/DeeJai1/OldMan-Stream-Companion-Public/releases/download/v1.0.1/OldManStreamCompanion-win-x64-v1.0.1.zip.sha256"
+      "name": "OldManStreamCompanion-win-x64-v1.0.2.zip",
+      "size": 160281548,
+      "sha256": "03d9c9c5b55728069dd4142b1fa0b698aaefa466eb3f7c78650ed2e0085c0d16",
+      "url": "https://github.com/DeeJai1/OldMan-Stream-Companion-Public/releases/download/v1.0.2/OldManStreamCompanion-win-x64-v1.0.2.zip",
+      "checksumUrl": "https://github.com/DeeJai1/OldMan-Stream-Companion-Public/releases/download/v1.0.2/OldManStreamCompanion-win-x64-v1.0.2.zip.sha256"
     }
   ],
-  "reportUrl": "https://github.com/DeeJai1/OldMan-Stream-Companion-Public/releases/download/v1.0.1/OldManStreamCompanion-Security-Scan-v1.0.1.json",
-  "readableReportUrl": "https://github.com/DeeJai1/OldMan-Stream-Companion-Public/releases/download/v1.0.1/OldManStreamCompanion-Security-Scan-v1.0.1.md",
-  "fingerprint": "7c1bc5f2d43451e37580935753ce19670650090c46f537138a61d020b75a9720"
+  "reportUrl": "https://github.com/DeeJai1/OldMan-Stream-Companion-Public/releases/download/v1.0.2/OldManStreamCompanion-Security-Scan-v1.0.2.json",
+  "readableReportUrl": "https://github.com/DeeJai1/OldMan-Stream-Companion-Public/releases/download/v1.0.2/OldManStreamCompanion-Security-Scan-v1.0.2.md",
+  "fingerprint": "058276358825e217955a13d6d5b0c6db8774d24d704ed63b016843b34bd496ca"
 }
