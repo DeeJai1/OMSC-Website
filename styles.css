@@ -174,11 +174,6 @@
   background: rgba(61, 188, 120, .12);
 }
 .omsc-capability-copy { min-width: 0; }
-#youtube-integration .omsc-capability-copy { overflow-wrap: anywhere; }
-#youtube-integration .omsc-capability-copy p + p { margin-top: 14px; }
-#youtube-integration .omsc-capability-copy a { color: #8de5ff; text-decoration: underline; text-underline-offset: 3px; }
-#youtube-integration .eyebrow { display: block; }
-.omsc-capability-symbol.youtube-symbol { color: #ff9b9b; background: rgba(255, 70, 70, .12); }
 .omsc-capability-kicker {
   display: block;
   margin: 0 0 8px;
@@ -217,8 +212,6 @@
   .omsc-capability-highlights { grid-template-columns: 1fr; }
 }
 @media (max-width: 520px) {
-  #youtube-integration .omsc-capability-card { display: block; }
-  #youtube-integration .omsc-capability-symbol { margin-bottom: 18px; }
   .omsc-capability-card { padding: 21px; gap: 13px; }
   .omsc-capability-symbol { flex-basis: 40px; width: 40px; height: 40px; font-size: 1.3rem; }
   .omsc-capability-card h3 { font-size: 1.04rem; }
@@ -348,3 +341,24 @@
 /* Public policy links on each main site page. */
 .footer-policy-links{display:flex;align-items:center;flex-wrap:wrap;gap:10px 20px}
 .footer-policy-links a{text-decoration:underline;text-underline-offset:3px}
+
+/* Shared platform purpose and permissions, below the homepage FAQ. */
+.platform-integrations { padding: 0 0 64px; }
+.platform-integrations-panel { padding: 28px 30px; border: 1px solid var(--border); border-radius: 13px; background: rgba(17, 26, 44, .8); }
+.platform-integrations h2 { margin: 8px 0 10px; font-size: clamp(1.55rem, 2.5vw, 2rem); }
+.platform-integrations-intro { margin-bottom: 22px; max-width: 850px; font-size: .88rem; }
+.platform-integrations-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.platform-integration { min-width: 0; padding-left: 14px; border-left: 2px solid var(--border); }
+.platform-integration h3 { margin: 0 0 7px; font-size: 1rem; }
+.platform-integration p, .platform-integrations-privacy p { margin: 0; font-size: .84rem; line-height: 1.75; }
+.twitch-integration { border-color: #b196ff; }
+.youtube-integration { border-color: #ff9696; }
+.kick-integration { border-color: #86e76f; }
+.platform-integrations-privacy { margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--border); }
+.platform-integrations-privacy p + p { margin-top: 7px; }
+.platform-integrations-links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 12px; font-size: .8rem; }
+.platform-integrations-links a { color: #8de5ff; text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 700px) {
+  .platform-integrations-panel { padding: 22px; }
+  .platform-integrations-grid { grid-template-columns: 1fr; gap: 16px; }
+}

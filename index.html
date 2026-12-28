@@ -12,7 +12,7 @@
   <meta property="og:url" content="https://www.oldmanstreamcompanion.com/">
   <link rel="canonical" href="https://www.oldmanstreamcompanion.com/">
   <link rel="icon" href="assets/omsc-favicon.png" type="image/png">
-  <link rel="stylesheet" href="styles.css?v=youtube-purpose-1">
+  <link rel="stylesheet" href="styles.css?v=platform-integrations-1">
   <script defer src="main.js?v=release-review-1"></script>
   <script defer src="/public-release-data.js?v=1"></script>
   <script defer src="/release-security.js?v=scan-dialog-2"></script>
@@ -113,37 +113,6 @@
       </div>
       <p class="feature-extra">And there's more: <strong>Stream Analytics</strong>, <strong>Shoutouts</strong>, <strong>Raid Welcome</strong>, <strong>Twitch event alerts</strong>, <a class="text-link" href="/commands/">command management</a>, <strong>Backup &amp; Restore</strong> and additional stream tools.</p>
     </div></section>
-
-    <section id="youtube-integration" class="features section-spacing" aria-labelledby="youtube-integration-title">
-      <div class="container">
-        <div class="section-heading centered">
-          <span class="eyebrow">OPTIONAL YOUTUBE CONNECTION · PRIVATE BETA</span>
-          <h2 id="youtube-integration-title">YouTube tools for your own channel.</h2>
-          <p>OMSC helps broadcasters manage their stream. YouTube integration is currently available in the private 1.0.3 beta, separately from the public stable installer.</p>
-        </div>
-        <div class="omsc-capability-highlights">
-          <article class="omsc-capability-card">
-            <span class="omsc-capability-symbol youtube-symbol" aria-hidden="true">YT</span>
-            <div class="omsc-capability-copy">
-              <h3>What the YouTube connection does</h3>
-              <p>With your permission, OMSC uses YouTube API Services to identify your channel and find its existing broadcasts and videos. Multichat displays your active YouTube live chat alongside Twitch and Kick, with platform icons.</p>
-              <p>You can send chat messages, delete messages and apply supported bans or timeouts on your own live chat. Stream Details lets you update the title and broad category of a selected existing broadcast or video. You can also enable a go-live message for your active YouTube chat.</p>
-              <p>Multichat combines chat sources; it does not create a multistream broadcasting setup. Feature availability depends on the connected account, permissions and live-chat availability.</p>
-            </div>
-          </article>
-          <article class="omsc-capability-card">
-            <span class="omsc-capability-symbol data-symbol" aria-hidden="true">▤</span>
-            <div class="omsc-capability-copy">
-              <h3>Your permission and data</h3>
-              <p>You connect through Google’s own sign-in and consent screen. Channel details, chat content, participant information and stream metadata are processed for the streaming features you enable. The desktop app and OMSC’s connection service handle the authorised connection as described in our Privacy Policy.</p>
-              <p>OMSC’s YouTube integration does not use Google API data for AI content generation or model training. It does not generate AI imagery, including non-consensual intimate imagery.</p>
-              <p>You can disconnect YouTube in OMSC and revoke OMSC’s access through your <a href="https://myaccount.google.com/connections" target="_blank" rel="noopener noreferrer">Google Account connections</a>. Local records, saved exports and hosted-data deletion requests are explained in our <a href="/privacy/">Privacy Policy</a>.</p>
-              <p>Read our <a href="/terms/">Terms of Service</a> and the <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube Terms of Service</a>. For support, email <a href="mailto:oldmanstreamingcompanion@gmail.com">oldmanstreamingcompanion@gmail.com</a>.</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
 
     <section id="preview" class="preview-section section-spacing"><div class="container"><div class="section-heading split-heading"><div><span class="eyebrow">A CLOSER LOOK</span><h2>Made for real streams.</h2></div><p>From music displays to alerts and credits, explore the tools you can configure for your stream.</p></div>
     <div class="preview-shell"><div class="preview-tabs" role="tablist" aria-label="OMSC feature previews"><button class="preview-tab active" id="tab-music" role="tab" aria-selected="true" aria-controls="panel-music" tabindex="0" data-panel="music" type="button"><span>01</span> Music &amp; Widgets</button><button class="preview-tab" id="tab-alerts" role="tab" aria-selected="false" aria-controls="panel-alerts" tabindex="-1" data-panel="alerts" type="button"><span>02</span> Alerts</button><button class="preview-tab" id="tab-credits" role="tab" aria-selected="false" aria-controls="panel-credits" tabindex="-1" data-panel="credits" type="button"><span>03</span> Stream Credits</button></div>
@@ -274,6 +243,33 @@
         </div>
       </details>
     </div></div></section>
+
+    <section id="youtube-integration" class="platform-integrations" aria-labelledby="platform-integrations-title">
+      <div class="container platform-integrations-panel">
+        <span class="eyebrow">CONNECTED PLATFORMS</span>
+        <h2 id="platform-integrations-title">Twitch, YouTube &amp; Kick</h2>
+        <p class="platform-integrations-intro">Connect your own channels. YouTube, Kick and the shared Multichat and Stream Details tools are currently in the private 1.0.3 beta.</p>
+        <div class="platform-integrations-grid">
+          <article class="platform-integration twitch-integration">
+            <h3>Twitch</h3>
+            <p>Native chat, commands, channel rewards and event alerts. Use your broadcaster or optional bot account, with title and game updates in the beta.</p>
+          </article>
+          <article class="platform-integration youtube-integration">
+            <h3>YouTube</h3>
+            <p>Uses YouTube API Services to find your channel and broadcasts, read, send and moderate live chat, and update a selected video’s title and broad category.</p>
+          </article>
+          <article class="platform-integration kick-integration">
+            <h3>Kick</h3>
+            <p>Bring Kick chat into Multichat, send messages, use supported moderation actions, and update your channel’s title and category.</p>
+          </article>
+        </div>
+        <div class="platform-integrations-privacy">
+          <p>With your permission, OMSC and its connection service process account details, chat, participant activity and stream metadata for enabled tools. Disconnect in OMSC or revoke access in your platform’s account settings.</p>
+          <p>The YouTube integration does not use Google API data for AI generation or model training, or generate non-consensual intimate imagery.</p>
+          <nav class="platform-integrations-links" aria-label="Platform permissions and policies"><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Service</a><a href="https://myaccount.google.com/connections" target="_blank" rel="noopener noreferrer">Google account access</a><a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube terms</a></nav>
+        </div>
+      </div>
+    </section>
 
     <section id="download" class="download-section"><div class="container download-shell"><div class="download-decoration download-decoration-left" aria-hidden="true"></div><div class="download-decoration download-decoration-right" aria-hidden="true"></div><div class="download-content"><span class="eyebrow">PUBLIC WINDOWS RELEASE</span><h2 data-public-download-title>OMSC public download</h2><p data-public-download-copy>I’m preparing the public Windows release of OldMan Stream Companion. The app will be free to use, run locally on your computer, and have no monthly subscription.</p><p class="launch-local-release">Public launch: <time data-launch-local datetime="2026-11-27T19:34:09Z">Saturday 28 November 2026, 6:04 am Adelaide (ACDT)</time><span class="launch-local-hint" data-launch-local-hint hidden>Shown in your local time.</span></p><div class="download-actions"><a class="btn btn-primary" data-public-installer data-launch-live hidden href="https://github.com/DeeJai1/OldMan-Stream-Companion-Public/releases">Download OMSC for Windows</a><span data-launch-pending class="launch-download-tag" role="status" data-launch-countdown><span class="launch-coming-soon-dot" aria-hidden="true"></span><span class="launch-countdown-copy"><span>Windows download · Coming Soon</span><span class="launch-countdown-value" aria-hidden="true"></span></span></span><a class="btn btn-outline" data-public-mirror hidden href="https://omsc-public-downloads.mattshoemark.workers.dev/installer">Backup download (Cloudflare)</a><a class="btn btn-outline" href="https://discord.gg/SG4fTGx7cP" target="_blank" rel="noopener noreferrer">Get updates on Discord <span aria-hidden="true">↗</span></a></div><p class="release-note" data-public-mirror-note hidden>GitHub blocked or unavailable? Use the Cloudflare backup. Both links provide the same version and installer SHA-256. No GitHub account is required.</p><p class="release-note"><span data-public-download-note>Public downloads will be linked here when the official stable release distribution is ready.</span> <a href="#release-security">Scan reports &amp; SHA-256 checksums</a>. Beta participation is separate: <a href="/beta/">request beta access</a>.</p></div></div></section>
 
