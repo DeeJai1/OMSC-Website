@@ -62,3 +62,9 @@ GitHub asset download counters cover the primary downloads only. This mirror
 adds no country tracking, visitor identifiers or claim that GitHub counts include
 Cloudflare transfers. A future combined download total would need a separate
 aggregate mirror counter.
+
+## Public policies
+
+Privacy Policy: `/privacy/`. Terms of Service: `/terms/`. Both are static, unauthenticated HTML pages linked from the homepage, Commands and Beta Access footers and listed in the sitemap. They use the existing OMSC styles with a separate readable policy layout. Use their canonical `https://www.oldmanstreamcompanion.com/` URLs in provider branding forms.
+
+The wording describes current behaviour, including default-on pseudonymous usage reporting, cloud OAuth/remote processing and the distinction between clearing OMSC credentials, revoking Google access and deleting local records. It does not certify Google approval or promise automatic deletion that is not implemented. Keep it in step with product changes and actual operator practices; qualified legal review is recommended for the applicable business and jurisdiction. No app release or Google verification submission is performed by adding these pages.

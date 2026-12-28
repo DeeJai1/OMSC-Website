@@ -337,3 +337,7 @@
 .scan-report-dialog dl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px 20px;margin:24px 0}
 .scan-report-dialog dt{font-weight:700}.scan-report-dialog dd{margin:0;overflow-wrap:anywhere}
 .scan-report-dialog .release-checksum p{overflow-wrap:anywhere}
+
+/* Public policy links on each main site page. */
+.footer-policy-links{display:flex;align-items:center;flex-wrap:wrap;gap:10px 20px}
+.footer-policy-links a{text-decoration:underline;text-underline-offset:3px}
