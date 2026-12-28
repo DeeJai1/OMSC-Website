@@ -174,6 +174,11 @@
   background: rgba(61, 188, 120, .12);
 }
 .omsc-capability-copy { min-width: 0; }
+#youtube-integration .omsc-capability-copy { overflow-wrap: anywhere; }
+#youtube-integration .omsc-capability-copy p + p { margin-top: 14px; }
+#youtube-integration .omsc-capability-copy a { color: #8de5ff; text-decoration: underline; text-underline-offset: 3px; }
+#youtube-integration .eyebrow { display: block; }
+.omsc-capability-symbol.youtube-symbol { color: #ff9b9b; background: rgba(255, 70, 70, .12); }
 .omsc-capability-kicker {
   display: block;
   margin: 0 0 8px;
@@ -212,6 +217,8 @@
   .omsc-capability-highlights { grid-template-columns: 1fr; }
 }
 @media (max-width: 520px) {
+  #youtube-integration .omsc-capability-card { display: block; }
+  #youtube-integration .omsc-capability-symbol { margin-bottom: 18px; }
   .omsc-capability-card { padding: 21px; gap: 13px; }
   .omsc-capability-symbol { flex-basis: 40px; width: 40px; height: 40px; font-size: 1.3rem; }
   .omsc-capability-card h3 { font-size: 1.04rem; }

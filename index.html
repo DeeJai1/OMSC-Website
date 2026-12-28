@@ -4,15 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#090e1b">
-  <meta name="description" content="Your stream has enough moving parts already. OldMan Stream Companion is free and local. Your computer. Your stream. Your tools. Your data. Native Twitch chat, commands and event alerts. No monthly subscription.">
+  <meta name="description" content="OldMan Stream Companion is a free Windows app for streamers: chat, alerts, song requests and OBS tools. Learn how the private beta uses YouTube for connected-channel chat and stream details.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Your stream has enough moving parts already. | OldMan Stream Companion">
-  <meta property="og:description" content="Free. Local. Your computer. Your stream. Your tools. Your data. Native Twitch chat and commands. No monthly subscription.">
+  <meta property="og:description" content="Free Windows tools for streamers: chat, alerts, song requests and OBS integration. Optional YouTube chat and stream-details tools are available in the private beta.">
   <meta property="og:image" content="https://www.oldmanstreamcompanion.com/assets/social-preview.png">
   <meta property="og:url" content="https://www.oldmanstreamcompanion.com/">
   <link rel="canonical" href="https://www.oldmanstreamcompanion.com/">
   <link rel="icon" href="assets/omsc-favicon.png" type="image/png">
-  <link rel="stylesheet" href="styles.css?v=scan-dialog-1">
+  <link rel="stylesheet" href="styles.css?v=youtube-purpose-1">
   <script defer src="main.js?v=release-review-1"></script>
   <script defer src="/public-release-data.js?v=1"></script>
   <script defer src="/release-security.js?v=scan-dialog-2"></script>
@@ -63,7 +63,7 @@
         <div class="hero-copy">
           <div class="eyebrow"><span class="eyebrow-line"></span> OLDMAN STREAM COMPANION</div>
           <h1 id="hero-title">Your stream has enough<br><span class="gradient-text">moving parts already.</span></h1>
-          <p class="hero-lede">Free. Local. Your computer. Your stream. Your tools. Your data.<br>Native Twitch chat and commands. No monthly subscription.</p>
+          <p class="hero-lede">OldMan Stream Companion is a free Windows app for streamers. Manage chat, alerts, song requests and OBS tools from one dashboard.<br>No monthly subscription.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#features">Explore features <span aria-hidden="true">↗</span></a>
             <span data-launch-pending class="launch-coming-soon" role="status" data-launch-countdown><span class="launch-coming-soon-dot" aria-hidden="true"></span><span class="launch-countdown-copy"><span>Download coming soon</span><span class="launch-countdown-value" aria-hidden="true"></span></span></span>
@@ -113,6 +113,37 @@
       </div>
       <p class="feature-extra">And there's more: <strong>Stream Analytics</strong>, <strong>Shoutouts</strong>, <strong>Raid Welcome</strong>, <strong>Twitch event alerts</strong>, <a class="text-link" href="/commands/">command management</a>, <strong>Backup &amp; Restore</strong> and additional stream tools.</p>
     </div></section>
+
+    <section id="youtube-integration" class="features section-spacing" aria-labelledby="youtube-integration-title">
+      <div class="container">
+        <div class="section-heading centered">
+          <span class="eyebrow">OPTIONAL YOUTUBE CONNECTION · PRIVATE BETA</span>
+          <h2 id="youtube-integration-title">YouTube tools for your own channel.</h2>
+          <p>OMSC helps broadcasters manage their stream. YouTube integration is currently available in the private 1.0.3 beta, separately from the public stable installer.</p>
+        </div>
+        <div class="omsc-capability-highlights">
+          <article class="omsc-capability-card">
+            <span class="omsc-capability-symbol youtube-symbol" aria-hidden="true">YT</span>
+            <div class="omsc-capability-copy">
+              <h3>What the YouTube connection does</h3>
+              <p>With your permission, OMSC uses YouTube API Services to identify your channel and find its existing broadcasts and videos. Multichat displays your active YouTube live chat alongside Twitch and Kick, with platform icons.</p>
+              <p>You can send chat messages, delete messages and apply supported bans or timeouts on your own live chat. Stream Details lets you update the title and broad category of a selected existing broadcast or video. You can also enable a go-live message for your active YouTube chat.</p>
+              <p>Multichat combines chat sources; it does not create a multistream broadcasting setup. Feature availability depends on the connected account, permissions and live-chat availability.</p>
+            </div>
+          </article>
+          <article class="omsc-capability-card">
+            <span class="omsc-capability-symbol data-symbol" aria-hidden="true">▤</span>
+            <div class="omsc-capability-copy">
+              <h3>Your permission and data</h3>
+              <p>You connect through Google’s own sign-in and consent screen. Channel details, chat content, participant information and stream metadata are processed for the streaming features you enable. The desktop app and OMSC’s connection service handle the authorised connection as described in our Privacy Policy.</p>
+              <p>OMSC’s YouTube integration does not use Google API data for AI content generation or model training. It does not generate AI imagery, including non-consensual intimate imagery.</p>
+              <p>You can disconnect YouTube in OMSC and revoke OMSC’s access through your <a href="https://myaccount.google.com/connections" target="_blank" rel="noopener noreferrer">Google Account connections</a>. Local records, saved exports and hosted-data deletion requests are explained in our <a href="/privacy/">Privacy Policy</a>.</p>
+              <p>Read our <a href="/terms/">Terms of Service</a> and the <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube Terms of Service</a>. For support, email <a href="mailto:oldmanstreamingcompanion@gmail.com">oldmanstreamingcompanion@gmail.com</a>.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
     <section id="preview" class="preview-section section-spacing"><div class="container"><div class="section-heading split-heading"><div><span class="eyebrow">A CLOSER LOOK</span><h2>Made for real streams.</h2></div><p>From music displays to alerts and credits, explore the tools you can configure for your stream.</p></div>
     <div class="preview-shell"><div class="preview-tabs" role="tablist" aria-label="OMSC feature previews"><button class="preview-tab active" id="tab-music" role="tab" aria-selected="true" aria-controls="panel-music" tabindex="0" data-panel="music" type="button"><span>01</span> Music &amp; Widgets</button><button class="preview-tab" id="tab-alerts" role="tab" aria-selected="false" aria-controls="panel-alerts" tabindex="-1" data-panel="alerts" type="button"><span>02</span> Alerts</button><button class="preview-tab" id="tab-credits" role="tab" aria-selected="false" aria-controls="panel-credits" tabindex="-1" data-panel="credits" type="button"><span>03</span> Stream Credits</button></div>
